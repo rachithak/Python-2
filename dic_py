@@ -1,0 +1,8 @@
+student={
+    "name":"rachitha",
+}
+student["collage"]="amc"
+student["age"]="18"
+student.pop("collage")
+for key,value in student.items():
+    print(key,":",value)
